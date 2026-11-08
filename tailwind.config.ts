@@ -3,7 +3,7 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   // Use "class" so you can toggle dark mode with a .dark class on <html> or <body>
-  darkMode: ["class"],
+  darkMode: "class",
 
   // Tell Tailwind where to look for class names
   content: [
